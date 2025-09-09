@@ -1,0 +1,290 @@
+.ota{
+    width: 100%;
+    height: 840px;
+    border: 1px solid black;
+    background: linear-gradient(to right, black 60%,#57B8FF 60%,#57B8FF 100%);
+
+}
+
+nav{
+    width: 1200px;
+height: 62px;
+top: 20px;
+left: 60px;
+opacity: 1;
+/* border: 2px solid black; */
+margin-left: -100px;
+
+}
+nav > ul{
+    margin-top: 20px;
+    display: flex;
+    justify-content: start;
+   
+}
+nav>ul>li{
+    list-style: none;
+    margin: 10px 40px;
+}
+nav> ul>li> a{
+    text-decoration: none;
+    /* font-size: 20px; */
+    text-transform: uppercase;
+    color: white;
+    font-family: Orbitron;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+
+}
+.menim{
+    margin-right: 300px;
+}
+.contac{
+    width: 178px;
+height: 50px;
+opacity: 1;
+border: 2px solid white;
+margin-top: -35px;
+margin-left: 45px;
+}
+.contactx{
+    text-align: center;
+    color: white;
+    padding-top: 5px;
+    font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+
+
+}
+.menuq{
+    width: 200px;
+    height: 50px;
+    margin-left: 1235px;
+    margin-top: -60px;
+    color: white;
+}
+.ab{
+    text-decoration: none;
+}
+
+
+.telpaq{
+    width: 1320px ;
+    height: 528px;
+    top: 291px;
+    left: 60px;
+    /* border: 1px solid white; */
+    margin-top: 75px;
+
+}
+.tpich{
+    width: 550px;
+height: 528px;
+opacity: 1;
+/* border: 1px solid white; */
+position: absolute;
+margin-left: 70px;
+}
+.tptx{
+    width: 660px;
+height: 32px;
+opacity: 1;
+/* border: 1px solid white; */
+
+}
+.tptx2{
+
+ width: 509px;
+height: 258px;
+opacity: 1;
+color: white;
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 72px;
+line-height: 86px;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+
+}
+.ikon{
+    position: relative;
+    top: -100px;
+    width: 300px;
+    left: 170px;
+
+
+}
+.frurt{
+    font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 16px;
+letter-spacing: 0%;
+text-transform: uppercase;
+color: #57B8FF;
+width: 203px;
+height: 16px;
+top: 6px;
+left: 40px;
+opacity: 1;
+padding-left: 40px;
+margin-top: -25px;
+
+
+}
+.lor{
+    width: 505px;
+height: 56px;
+top: 349px;
+opacity: 1;
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #999999;
+
+
+
+}
+.bt{
+    width: 203px;
+height: 70px;
+opacity: 1;
+background-color: #57B8FF;
+color:  #FFFFFF;
+margin-top: 30px;
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+.tx{
+    font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 0%;
+color: #FFFFFF;
+margin-left: 250px;
+margin-top: -50px;
+
+}
+/* 90° o‘ngga burish */
+.aylana > ul{
+    display: flex;
+    justify-content: start;
+   transform: rotate(90deg);
+   position: relative;
+   top: 80px;
+   left: -600px;
+}
+.aylana>ul>li{
+    list-style: none;
+    margin: 10px 40px;
+}
+.aylana> ul>li> a{
+    text-decoration: none;
+    /* font-size: 20px; */
+    text-transform: uppercase;
+    color:#80858F;
+    transform: rotate(90deg);
+
+
+}
+
+.tepa2{
+    width: 100%;
+height: 542px;
+opacity: 1;
+background-color: #FDD04A;
+border: 1px solid #FDD04A;
+
+}
+.tepaich1{
+    width: 1320px;
+height: 300px ;
+opacity: 1;
+/* border: 1px solid white; */
+margin-top: 120px;
+margin-left: 100px;
+}
+.our{
+    width: 374px;
+height: 58px;
+opacity: 1;
+font-family: Orbitron;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+line-height: 58px;
+letter-spacing: 0%;
+text-align: center;
+text-transform: capitalize;
+color:#222730;
+margin-left: 450px;
+
+
+}
+.Vector{
+    margin-left: 550px;
+    margin-top: -25px;
+    width: 200px;
+}
+.sur22{
+    width: 576px;
+height: 52px;
+font-family: Orbitron;
+font-weight: 400px;
+font-style: Regular;
+font-size: 16px;
+line-height: 26px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.or{
+    margin-left: 350px;
+    margin-bottom: 30px;
+}
+.im{
+    margin-left: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.tepa3{
+    width: 100%px;
+height: 1080px;
+opacity: 1;
+
+    background-image: url("6745cec7a62b403a4434f07deb0b6c0d1af0db9c.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+
+    
+}
+.dv{
+    width: 770px;
+    height: 50px;
+    opacity: 1;
+    border: 1px solid black;
+    margin-top: 70px;
+    margin-left: 100px;
+
+}
